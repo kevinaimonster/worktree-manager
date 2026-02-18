@@ -1,0 +1,36 @@
+{
+  "name": "worktree-manager-mcp",
+  "version": "0.1.0",
+  "description": "MCP Server + Claude Code Skill for managing clean git worktrees across repos",
+  "type": "module",
+  "bin": {
+    "worktree-manager": "./build/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "prepare": "tsc",
+    "dev": "tsc --watch"
+  },
+  "keywords": [
+    "mcp",
+    "claude-code",
+    "git",
+    "worktree",
+    "ai-coding",
+    "model-context-protocol"
+  ],
+  "author": "kevinaimonster",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kevinaimonster/worktree-manager.git"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.26.0",
+    "zod": "^3.24.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.0",
+    "@types/node": "^22.0.0"
+  }
+}
